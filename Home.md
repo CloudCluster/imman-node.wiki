@@ -10,7 +10,7 @@ The system is distributed by design, you can add as many nodes as you need and e
 
 This is how it works, and how much we save every month (based on the stats from one of the existing installations):
 
-First everything was served right from AWS S3 Bucket:
+In the beginning, everything was served right from AWS S3 Bucket:
 
 ![AWS](https://github.com/CloudCluster/cloudcluster.github.io/blob/master/img/CCIO-ImMan-AWS.png)
 
