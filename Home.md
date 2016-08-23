@@ -2,7 +2,7 @@
 
 ImMan is a distributed system for caching and manipulation images stored on Amazon AWS S3.
 
-The initial idea was just to save money on traffic from AWS S3 to the clients by caching the files on [DigitalOcean](https://www.digitalocean.com/) Droplets and distributing them from the droplets via [CloudFlare](https://www.cloudflare.com/) to the clients.
+The initial idea was just to save money on traffic from AWS S3 to the clients by caching the files on [DigitalOcean](https://m.do.co/c/9e592545f7b6) Droplets and distributing them from the droplets via [CloudFlare](https://www.cloudflare.com/) to the clients.
 
 But since most the files were images, which some times require resizing, we've added the image manipulation feature right to the cache, and now we are saving money on storing the files as well, since we don't need to store resized images, only the originals.
 
@@ -20,7 +20,7 @@ The cost was around $3,300 every month, which is almost $40K per year. And they 
 
 ![CF](https://github.com/CloudCluster/cloudcluster.github.io/blob/master/img/CCIO-ImMan-CF.png)
 
-Now the cost is around $1,550 per month or $18,600 per year. Thanks CloudFlare! But if we set the ImMan on DigitalOcean droplets, we'll have an image manipulation service and save even more traffic from AWS by caching those files:
+Now the cost is around $1,550 per month or $18,600 per year. Thanks CloudFlare! But if we set the ImMan on [DigitalOcean droplets](https://m.do.co/c/9e592545f7b6), we'll have an image manipulation service and save even more traffic from AWS by caching those files:
 
 ![DO](https://github.com/CloudCluster/cloudcluster.github.io/blob/master/img/CCIO-ImMan-DO.png)
 
