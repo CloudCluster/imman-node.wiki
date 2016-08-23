@@ -14,7 +14,7 @@ First everything was served right from AWS S3 Bucket:
 
 ![AWS](https://github.com/CloudCluster/cloudcluster.github.io/blob/master/img/CCIO-ImMan-AWS.png)
 
-The cost was around $3,300 every month, which is almost $40K per year. And they say Amazon is cheep ;-)
+The cost was around $3,300 every month, which is almost $40K per year. And they say Amazon is cheap ;-)
 
 [CloudFlare](https://www.cloudflare.com/) CDN easy to enable and it saves traffic, and money:
 
